@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="include">
+      <UniqueIdentifier>{a633330c-912c-4cc8-bda0-da002e631597}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="shaders">
+      <UniqueIdentifier>{032216bc-ebf3-486d-b847-e210727679ba}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\**\*.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\**\*.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\**\*.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\shader.h" />
+    <ClInclude Include="include\**\*.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\renderer.h" />
+    <ClInclude Include="include\shader.h" />
+    <ClInclude Include="include\renderer.h" />
+    <ClInclude Include="include\shader.h" />
+    <ClInclude Include="include\**\*.h">
+      <Filter>include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\**\*.h">
+      <Filter>include</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="shaders\**\*.*">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="shaders\**\*.*">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="shaders\**\*.*">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="shaders\basic.vert" />
+    <None Include="shaders\**\*.*">
+      <Filter>shaders</Filter>
+    </None>
+    <None Include="shaders\basic.vert" />
+    <None Include="shaders\**\*.*">
+      <Filter>shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\**\*.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
